@@ -5,7 +5,7 @@ pipeline {
         APP_NAME = 'produk-service'
         IMAGE_NAME = 'produk-service-local'
         HOST_PORT = '8081'
-        CONTAINER_PORT = '8080'
+        CONTAINER_PORT = '8081'
     }
 
     stages {
