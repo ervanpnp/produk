@@ -2,10 +2,10 @@ pipeline {
     agent any
 
     environment {
-        APP_NAME = 'produk'
-        IMAGE_NAME = 'produk-service'
+        APP_NAME = 'produk-service'
+        IMAGE_NAME = 'produk-service-local'
         HOST_PORT = '8081'
-        CONTAINER_PORT = '8081'
+        CONTAINER_PORT = '8080'
     }
 
     stages {
@@ -17,8 +17,7 @@ pipeline {
 
         stage('Build & Test (Maven)') {
             steps {
-                // Di Windows, gunakan mvnw.bat, bukan ./mvnw
-                bat 'mvnw.bat clean package -DskipTests=false'
+                bat 'mvnw.cmd clean package -DskipTests=false'
             }
         }
 
