@@ -17,7 +17,7 @@ public class ProdukService {
     private ProdukRepository produkRepository;
 
     public List<Produk> getAllProduk() {
-        log.info("Fetching all products from the database");
+        log.info("Ambil semua produk");
         return produkRepository.findAll();
     }
 
